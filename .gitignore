@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+backend/.venv/
+backend/venv/
+
+# Environment variables and secrets
+backend/.env
+.env
+.env.*
+
+# Allow safe example configuration
+!.env.example
+!backend/.env.example
+
+# Local files
+*.log
